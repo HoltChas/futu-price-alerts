@@ -258,23 +258,6 @@ This file is useful for duplicate prevention and `delete-created`.
 
 该文件用于防重复和 `delete-created` 精确删除。
 
-## Publishing Safety / 发布安全
-
-Do not commit real `alerts.yaml` or `created_reminders.json`.
-
-不要提交真实的 `alerts.yaml` 或 `created_reminders.json`。
-
-The repository includes:
-
-仓库只包含：
-
-- `alerts.example.yaml`
-- `created_reminders.example.json`
-
-The real local files are ignored by `.gitignore`.
-
-真实本地文件已被 `.gitignore` 排除。
-
 ## Disclaimer / 免责声明
 
 This project is a personal productivity tool for price reminders. It is not financial advice and does not execute trades.
