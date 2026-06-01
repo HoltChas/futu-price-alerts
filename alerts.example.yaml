@@ -1,0 +1,26 @@
+opend:
+  host: "127.0.0.1"
+  port: 11111
+
+defaults:
+  frequency: "always"
+  sessions:
+    - "US_PRE"
+    - "OPEN"
+    - "US_AFTER"
+    - "US_OVERNIGHT"
+
+alerts:
+  - code: "US.GOOGL"
+    direction: "up"
+    price: 380
+    note: "示例上涨提醒"
+    group: "sell"
+    enabled: true
+
+  - code: "US.QQQM"
+    direction: "down"
+    price: 304
+    note: "示例下跌提醒"
+    group: "buy"
+    enabled: true
